@@ -1,0 +1,2 @@
+Model,Model Size (MB),Average Inference Time (ms),Median Inference Time (ms),Minimum Inference Time (ms)
+Custom CNN,1.334381103515625,23.022512259940413,22.281670499978645,19.456028999229602

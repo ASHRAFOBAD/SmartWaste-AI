@@ -1,0 +1,2 @@
+Model,Model Size (MB),Average Inference Time (ms),Median Inference Time (ms),Minimum Inference Time (ms)
+VGG16,57.74248504638672,33.86643081999864,32.61464099978184,31.014558999231667

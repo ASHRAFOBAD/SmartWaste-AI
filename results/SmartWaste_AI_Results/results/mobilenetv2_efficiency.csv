@@ -1,0 +1,2 @@
+Model,Model Size (MB),Average Inference Time (ms),Median Inference Time (ms),Minimum Inference Time (ms),P95 Inference Time (ms),GPU,Warm-up Runs,Measured Runs
+MobileNetV2,12.953259468078613,165.68109486997855,151.10169049967226,139.5650829999795,219.02734875102394,NVIDIA Tesla T4,20,100
